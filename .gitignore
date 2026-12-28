@@ -1,0 +1,4 @@
+# scripts that compute the site's data on the lab's servers: not part of the site
+*.py
+*.sh
+__pycache__/

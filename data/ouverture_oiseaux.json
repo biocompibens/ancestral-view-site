@@ -1,0 +1,702 @@
+[
+{
+"i": 10647,
+"nom": "Euplectes franciscanus",
+"ancetres": 20,
+"limite_Ma": 23.4,
+"couleur": 133.8
+},
+{
+"i": 5637,
+"nom": "Aratinga solstitialis",
+"ancetres": 17,
+"limite_Ma": 29.7,
+"couleur": 110.5
+},
+{
+"i": 10737,
+"nom": "Ploceus xanthopterus",
+"ancetres": 25,
+"limite_Ma": 23.4,
+"couleur": 109.5
+},
+{
+"i": 12337,
+"nom": "Anisognathus somptuosus",
+"ancetres": 33,
+"limite_Ma": 23.4,
+"couleur": 108.6
+},
+{
+"i": 4566,
+"nom": "Ceyx rufidorsa",
+"ancetres": 7,
+"limite_Ma": 33.2,
+"couleur": 107.2
+},
+{
+"i": 13328,
+"nom": "Carterornis chrysomela",
+"ancetres": 11,
+"limite_Ma": 21.6,
+"couleur": 106.7
+},
+{
+"i": 12459,
+"nom": "Tangara chilensis",
+"ancetres": 36,
+"limite_Ma": 23.4,
+"couleur": 105.9
+},
+{
+"i": 11588,
+"nom": "Icterus jamacaii",
+"ancetres": 30,
+"limite_Ma": 23.4,
+"couleur": 104.9
+},
+{
+"i": 12912,
+"nom": "Laniarius mufumbiri",
+"ancetres": 14,
+"limite_Ma": 21.6,
+"couleur": 104.6
+},
+{
+"i": 11037,
+"nom": "Drepanis coccinea",
+"ancetres": 22,
+"limite_Ma": 23.4,
+"couleur": 104.2
+},
+{
+"i": 5609,
+"nom": "Guaruba guarouba",
+"ancetres": 17,
+"limite_Ma": 29.7,
+"couleur": 104.0
+},
+{
+"i": 10997,
+"nom": "Euphonia violacea",
+"ancetres": 23,
+"limite_Ma": 23.4,
+"couleur": 103.6
+},
+{
+"i": 11654,
+"nom": "Gymnomystax mexicanus",
+"ancetres": 29,
+"limite_Ma": 23.4,
+"couleur": 103.3
+},
+{
+"i": 10967,
+"nom": "Chlorophonia cyanocephala",
+"ancetres": 18,
+"limite_Ma": 23.4,
+"couleur": 100.3
+},
+{
+"i": 8865,
+"nom": "Trochalopteron milnei",
+"ancetres": 21,
+"limite_Ma": 23.4,
+"couleur": 100.3
+},
+{
+"i": 11900,
+"nom": "Cardinalis phoeniceus",
+"ancetres": 24,
+"limite_Ma": 23.4,
+"couleur": 98.4
+},
+{
+"i": 4544,
+"nom": "Corythornis cristatus",
+"ancetres": 6,
+"limite_Ma": 33.2,
+"couleur": 98.1
+},
+{
+"i": 5723,
+"nom": "Neophema splendida",
+"ancetres": 10,
+"limite_Ma": 29.7,
+"couleur": 97.9
+},
+{
+"i": 4549,
+"nom": "Alcedo meninting",
+"ancetres": 5,
+"limite_Ma": 33.2,
+"couleur": 97.4
+},
+{
+"i": 5918,
+"nom": "Pipra fasciicauda",
+"ancetres": 7,
+"limite_Ma": 17.4,
+"couleur": 97.1
+},
+{
+"i": 7351,
+"nom": "Epthianura crocea",
+"ancetres": 7,
+"limite_Ma": 18.7,
+"couleur": 97.1
+},
+{
+"i": 11088,
+"nom": "Carpodacus sipahi",
+"ancetres": 20,
+"limite_Ma": 23.4,
+"couleur": 96.2
+},
+{
+"i": 10669,
+"nom": "Foudia madagascariensis",
+"ancetres": 20,
+"limite_Ma": 23.4,
+"couleur": 93.6
+},
+{
+"i": 11677,
+"nom": "Amblyramphus holosericeus",
+"ancetres": 30,
+"limite_Ma": 23.4,
+"couleur": 93.3
+},
+{
+"i": 10281,
+"nom": "Aethopyga gouldiae",
+"ancetres": 15,
+"limite_Ma": 23.4,
+"couleur": 92.1
+},
+{
+"i": 12333,
+"nom": "Cnemathraupis eximia",
+"ancetres": 33,
+"limite_Ma": 23.4,
+"couleur": 92.0
+},
+{
+"i": 12331,
+"nom": "Buthraupis montana",
+"ancetres": 32,
+"limite_Ma": 23.4,
+"couleur": 91.9
+},
+{
+"i": 10461,
+"nom": "Erythrura psittacea",
+"ancetres": 17,
+"limite_Ma": 23.4,
+"couleur": 91.5
+},
+{
+"i": 5809,
+"nom": "Lorius garrulus",
+"ancetres": 11,
+"limite_Ma": 29.7,
+"couleur": 91.0
+},
+{
+"i": 10319,
+"nom": "Cinnyris regius",
+"ancetres": 16,
+"limite_Ma": 23.4,
+"couleur": 90.8
+},
+{
+"i": 5913,
+"nom": "Manacus aurantiacus",
+"ancetres": 6,
+"limite_Ma": 17.4,
+"couleur": 90.1
+},
+{
+"i": 6471,
+"nom": "Pyrocephalus rubinus",
+"ancetres": 17,
+"limite_Ma": 23.2,
+"couleur": 88.9
+},
+{
+"i": 10242,
+"nom": "Prionochilus xanthopygius",
+"ancetres": 12,
+"limite_Ma": 23.4,
+"couleur": 88.3
+},
+{
+"i": 12227,
+"nom": "Dacnis flaviventer",
+"ancetres": 29,
+"limite_Ma": 23.4,
+"couleur": 88.0
+},
+{
+"i": 12328,
+"nom": "Sporathraupis cyanocephala",
+"ancetres": 30,
+"limite_Ma": 23.4,
+"couleur": 86.7
+},
+{
+"i": 12220,
+"nom": "Cyanerpes caeruleus",
+"ancetres": 26,
+"limite_Ma": 23.4,
+"couleur": 86.4
+},
+{
+"i": 11688,
+"nom": "Protonotaria citrea",
+"ancetres": 24,
+"limite_Ma": 23.4,
+"couleur": 86.3
+},
+{
+"i": 5812,
+"nom": "Trichoglossus borneus",
+"ancetres": 12,
+"limite_Ma": 29.7,
+"couleur": 85.9
+},
+{
+"i": 11912,
+"nom": "Piranga olivacea",
+"ancetres": 25,
+"limite_Ma": 23.4,
+"couleur": 85.6
+},
+{
+"i": 11861,
+"nom": "Myioborus melanocephalus",
+"ancetres": 36,
+"limite_Ma": 23.4,
+"couleur": 85.4
+},
+{
+"i": 9435,
+"nom": "Niltava sundara",
+"ancetres": 16,
+"limite_Ma": 23.4,
+"couleur": 85.3
+},
+{
+"i": 5653,
+"nom": "Ara macao",
+"ancetres": 19,
+"limite_Ma": 29.7,
+"couleur": 84.7
+},
+{
+"i": 1468,
+"nom": "Ptilinopus victor",
+"ancetres": 9,
+"limite_Ma": 34.3,
+"couleur": 84.2
+},
+{
+"i": 9772,
+"nom": "Tarsiger chrysaeus",
+"ancetres": 18,
+"limite_Ma": 23.4,
+"couleur": 84.2
+},
+{
+"i": 10694,
+"nom": "Anaplectes rubriceps",
+"ancetres": 22,
+"limite_Ma": 23.4,
+"couleur": 84.2
+},
+{
+"i": 11994,
+"nom": "Ramphocelus bresilius",
+"ancetres": 28,
+"limite_Ma": 23.4,
+"couleur": 84.1
+},
+{
+"i": 11962,
+"nom": "Chrysothlypis chrysomelas",
+"ancetres": 23,
+"limite_Ma": 23.4,
+"couleur": 84.1
+},
+{
+"i": 12009,
+"nom": "Rhodospingus cruentus",
+"ancetres": 28,
+"limite_Ma": 23.4,
+"couleur": 83.8
+},
+{
+"i": 11725,
+"nom": "Geothlypis flavovelata",
+"ancetres": 30,
+"limite_Ma": 23.4,
+"couleur": 83.5
+},
+{
+"i": 10203,
+"nom": "Dicaeum trigonostigma",
+"ancetres": 10,
+"limite_Ma": 23.4,
+"couleur": 83.5
+},
+{
+"i": 11960,
+"nom": "Chlorophanes spiza",
+"ancetres": 23,
+"limite_Ma": 23.4,
+"couleur": 83.3
+},
+{
+"i": 3914,
+"nom": "Eubucco bourcierii",
+"ancetres": 5,
+"limite_Ma": 25.9,
+"couleur": 82.9
+},
+{
+"i": 12320,
+"nom": "Iridosornis jelskii",
+"ancetres": 29,
+"limite_Ma": 23.4,
+"couleur": 82.3
+},
+{
+"i": 5754,
+"nom": "Psephotellus varius",
+"ancetres": 12,
+"limite_Ma": 29.7,
+"couleur": 82.0
+},
+{
+"i": 12349,
+"nom": "Chlorochrysa nitidissima",
+"ancetres": 30,
+"limite_Ma": 23.4,
+"couleur": 81.9
+},
+{
+"i": 8484,
+"nom": "Microtarsus melanocephalos",
+"ancetres": 14,
+"limite_Ma": 23.4,
+"couleur": 81.7
+},
+{
+"i": 11028,
+"nom": "Mycerobas affinis",
+"ancetres": 20,
+"limite_Ma": 23.4,
+"couleur": 81.3
+},
+{
+"i": 11671,
+"nom": "Xanthopsar flavus",
+"ancetres": 34,
+"limite_Ma": 23.4,
+"couleur": 81.2
+},
+{
+"i": 9496,
+"nom": "Pogonocichla stellata",
+"ancetres": 14,
+"limite_Ma": 23.4,
+"couleur": 81.1
+},
+{
+"i": 11932,
+"nom": "Passerina leclancherii",
+"ancetres": 25,
+"limite_Ma": 23.4,
+"couleur": 81.1
+},
+{
+"i": 11756,
+"nom": "Setophaga pitiayumi",
+"ancetres": 33,
+"limite_Ma": 23.4,
+"couleur": 80.8
+},
+{
+"i": 11500,
+"nom": "Icteria virens",
+"ancetres": 20,
+"limite_Ma": 23.4,
+"couleur": 80.6
+},
+{
+"i": 9086,
+"nom": "Culicicapa helianthea",
+"ancetres": 6,
+"limite_Ma": 23.4,
+"couleur": 80.4
+},
+{
+"i": 3571,
+"nom": "Harpactes duvaucelii",
+"ancetres": 5,
+"limite_Ma": 27.1,
+"couleur": 80.3
+},
+{
+"i": 11158,
+"nom": "Crithagra flaviventris",
+"ancetres": 28,
+"limite_Ma": 23.4,
+"couleur": 80.2
+},
+{
+"i": 7605,
+"nom": "Petroica multicolor",
+"ancetres": 4,
+"limite_Ma": 23.1,
+"couleur": 80.1
+},
+{
+"i": 12163,
+"nom": "Sicalis columbiana",
+"ancetres": 29,
+"limite_Ma": 23.4,
+"couleur": 79.7
+},
+{
+"i": 7655,
+"nom": "Melanochlora sultanea",
+"ancetres": 5,
+"limite_Ma": 23.4,
+"couleur": 79.4
+},
+{
+"i": 5799,
+"nom": "Agapornis fischeri",
+"ancetres": 13,
+"limite_Ma": 29.7,
+"couleur": 79.2
+},
+{
+"i": 8492,
+"nom": "Rubigula cyaniventris",
+"ancetres": 17,
+"limite_Ma": 23.4,
+"couleur": 78.7
+},
+{
+"i": 10465,
+"nom": "Chloebia gouldiae",
+"ancetres": 15,
+"limite_Ma": 23.4,
+"couleur": 78.5
+},
+{
+"i": 10301,
+"nom": "Leptocoma sperata",
+"ancetres": 14,
+"limite_Ma": 23.4,
+"couleur": 78.0
+},
+{
+"i": 11524,
+"nom": "Leistes militaris",
+"ancetres": 28,
+"limite_Ma": 23.4,
+"couleur": 77.9
+},
+{
+"i": 9583,
+"nom": "Ficedula zanthopygia",
+"ancetres": 18,
+"limite_Ma": 23.4,
+"couleur": 77.6
+},
+{
+"i": 6284,
+"nom": "Pseudocolopteryx sclateri",
+"ancetres": 17,
+"limite_Ma": 23.2,
+"couleur": 76.5
+},
+{
+"i": 12900,
+"nom": "Chlorophoneus sulfureopectus",
+"ancetres": 11,
+"limite_Ma": 21.6,
+"couleur": 75.7
+},
+{
+"i": 5886,
+"nom": "Erythropitta ussheri",
+"ancetres": 4,
+"limite_Ma": 19.2,
+"couleur": 75.5
+},
+{
+"i": 5709,
+"nom": "Alisterus scapularis",
+"ancetres": 6,
+"limite_Ma": 29.7,
+"couleur": 74.7
+},
+{
+"i": 5805,
+"nom": "Vini solitaria",
+"ancetres": 9,
+"limite_Ma": 29.7,
+"couleur": 73.8
+},
+{
+"i": 11872,
+"nom": "Pheucticus chrysopeplus",
+"ancetres": 22,
+"limite_Ma": 23.4,
+"couleur": 73.7
+},
+{
+"i": 11978,
+"nom": "Eucometis penicillata",
+"ancetres": 25,
+"limite_Ma": 23.4,
+"couleur": 73.4
+},
+{
+"i": 459,
+"nom": "Lophophorus impejanus",
+"ancetres": 8,
+"limite_Ma": 30.7,
+"couleur": 73.2
+},
+{
+"i": 11734,
+"nom": "Vermivora cyanoptera",
+"ancetres": 25,
+"limite_Ma": 23.4,
+"couleur": 73.1
+},
+{
+"i": 6093,
+"nom": "Tachuris rubrigastra",
+"ancetres": 5,
+"limite_Ma": 23.2,
+"couleur": 73.0
+},
+{
+"i": 6333,
+"nom": "Myiozetetes luteiventris",
+"ancetres": 18,
+"limite_Ma": 23.2,
+"couleur": 72.7
+},
+{
+"i": 8669,
+"nom": "Lioparus chrysotis",
+"ancetres": 14,
+"limite_Ma": 23.4,
+"couleur": 72.5
+},
+{
+"i": 8888,
+"nom": "Leiothrix argentauris",
+"ancetres": 23,
+"limite_Ma": 23.4,
+"couleur": 72.4
+},
+{
+"i": 7473,
+"nom": "Myzomela caledonica",
+"ancetres": 10,
+"limite_Ma": 18.7,
+"couleur": 72.1
+},
+{
+"i": 5879,
+"nom": "Pitta sordida",
+"ancetres": 6,
+"limite_Ma": 19.2,
+"couleur": 71.9
+},
+{
+"i": 4634,
+"nom": "Actenoides concretus",
+"ancetres": 8,
+"limite_Ma": 33.2,
+"couleur": 71.8
+},
+{
+"i": 11674,
+"nom": "Pseudoleistes guirahuro",
+"ancetres": 35,
+"limite_Ma": 23.4,
+"couleur": 71.8
+},
+{
+"i": 11968,
+"nom": "Hemithraupis ruficapilla",
+"ancetres": 26,
+"limite_Ma": 23.4,
+"couleur": 71.7
+},
+{
+"i": 3921,
+"nom": "Ramphastos toco",
+"ancetres": 5,
+"limite_Ma": 25.9,
+"couleur": 71.6
+},
+{
+"i": 12397,
+"nom": "Chalcothraupis ruficervix",
+"ancetres": 32,
+"limite_Ma": 23.4,
+"couleur": 71.4
+},
+{
+"i": 11216,
+"nom": "Spinus notatus",
+"ancetres": 27,
+"limite_Ma": 23.4,
+"couleur": 71.4
+},
+{
+"i": 9083,
+"nom": "Chelidorhynx hypoxanthus",
+"ancetres": 5,
+"limite_Ma": 23.4,
+"couleur": 70.7
+},
+{
+"i": 10875,
+"nom": "Tmetothylacus tenellus",
+"ancetres": 18,
+"limite_Ma": 23.4,
+"couleur": 70.5
+},
+{
+"i": 9519,
+"nom": "Cossypha natalensis",
+"ancetres": 20,
+"limite_Ma": 23.4,
+"couleur": 70.4
+},
+{
+"i": 10872,
+"nom": "Macronyx croceus",
+"ancetres": 19,
+"limite_Ma": 23.4,
+"couleur": 70.2
+},
+{
+"i": 9048,
+"nom": "Zosterops palpebrosus",
+"ancetres": 21,
+"limite_Ma": 23.4,
+"couleur": 70.2
+}
+]
